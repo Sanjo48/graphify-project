@@ -1,6 +1,6 @@
 # Project Knowledge Graph Map
 
-**Generiert:** So. 19 Apr. 2026 13:54:31 CEST
+**Generiert:** So. 19 Apr. 2026 15:07:25 CEST
 
 ## Alle Dateien
 - [[README.md|README.md]] #README_md
@@ -8,6 +8,7 @@
 - [[docs/test1.md|test1.md]] #docs-test1_md
 - [[docs/test2.md|test2.md]] #docs-test2_md
 - [[graphify.py|graphify.py]] #graphify_py
+- [[new_note.md|new_note.md]] #new_note_md
 - [[notes.md|notes.md]] #notes_md
 - [[project_map.md|project_map.md]] #project_map_md
 - [[src/main.py|main.py]] #src-main_py
@@ -20,6 +21,7 @@
 ### ROOT
 - README.md
 - graphify.py
+- new_note.md
 - notes.md
 - project_map.md
 
@@ -41,11 +43,11 @@
 - config.yaml
 
 ## Stats Token-Spar-Tipp
-- **Gesamt Dateien:** 11
+- **Gesamt Dateien:** 12
 - **Ordner:** 6
 **Typen:**
   - .csv: 1
-  - .md: 5
+  - .md: 6
   - .py: 4
   - .yaml: 1
 
