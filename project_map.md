@@ -1,6 +1,6 @@
 # Project Knowledge Graph Map
 
-**Generiert:** So. 19 Apr. 2026 13:47:41 CEST
+**Generiert:** So. 19 Apr. 2026 13:54:31 CEST
 
 ## Alle Dateien
 - [[README.md|README.md]] #README_md
